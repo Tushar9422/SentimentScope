@@ -1,0 +1,4 @@
+# Jupyter and Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
